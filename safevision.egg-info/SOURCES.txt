@@ -1,0 +1,8 @@
+README.md
+pyproject.toml
+safevision/__init__.py
+safevision.egg-info/PKG-INFO
+safevision.egg-info/SOURCES.txt
+safevision.egg-info/dependency_links.txt
+safevision.egg-info/requires.txt
+safevision.egg-info/top_level.txt

@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "safevision"
+version = "1.0.0"
+description = "Official Python SDK for the SafeVision visual content moderation API"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.8"
+dependencies = ["requests>=2.28"]
+
+keywords = [
+    "safevision", "content-moderation", "nsfw", "image-moderation",
+    "censorship", "gore-detection", "weapons-detection", "api-client"
+]
+
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "Topic :: Internet :: WWW/HTTP",
+]
+
+[[project.authors]]
+name = "SafeVision"
+email = "safevisioncontactsupport@gmail.com"
+
+[project.urls]
+Homepage    = "https://safevision.guardextech.com"
+Repository  = "https://github.com/safevision/safevision-python"
+Documentation = "https://safevision.guardextech.com/#docs"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["safevision*"]
